@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; connect-src 'self' blob: data: https://api.open-meteo.com https://geocoding-api.open-meteo.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>衣序 · 今天穿什么</title>
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="随手拍进衣橱，按场合、风格和心情试搭。无需登录，衣物照片只留在你的浏览器里。">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="application-name" content="衣序 V1.7">
+<link rel="stylesheet" href="yixu-17.css">
+<script defer src="yixu-17.js"></script>
+</head>
+<body>
+<header id="header"></header>
+<main id="main"><div style="font:15px/1.7 system-ui;text-align:center;margin:15vh auto;color:#7f2941"><strong style="font-size:24px">衣序</strong><br>正在打开衣橱…<br><a style="color:#6c6662;display:inline-block;padding:12px" href="./">重新加载</a></div></main>
+<dialog id="dialog" aria-labelledby="dlgTitle"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" hidden accept="image/*" capture="environment" id="camera">
+<input type="file" hidden accept="image/*" multiple id="upload">
+<input type="file" hidden accept="image/*" id="replace">
+<input type="file" hidden accept="image/*" id="bodyUpload">
+<input type="file" hidden accept="application/json,.json,.yxw,application/octet-stream" id="restore">
+<noscript>请打开 JavaScript 使用衣序。</noscript>
+</body>
+</html>
